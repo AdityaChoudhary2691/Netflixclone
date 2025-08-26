@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assests/bg1.jpg);
+    height: 80vh;
+    position: relative;
+    background-position: center center;
+    height: 80vh;
+    background-size: max(1300px, 100vw);
+    background-repeat: no-repeat;
+}
+
+.main .box {
+    background-color: black;
+    opacity: 0.69;
+    height: 80vh;
+    width: 100vw;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 75vw;
+    margin: auto;
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+    gap: 5px;
+}
+
+
+nav img {
+    width: 150px;
+}
+
+.main .content {
+    width: 45vw;
+    height: auto;
+    position: relative;
+    justify-self: center;
+    align-items: center;
+    z-index: 10;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.main .content h1 {
+    font-size: 60px;
+}
+
+.main .signup {
+    position: relative;
+    justify-self: center;
+    align-items: center;
+    margin: auto;
+}
+
+.btn {
+    background-color: white;
+    color: rgb(255, 255, 255);
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    padding: 2px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 2px;
+}
+
+.l-btn {
+    background: transparent;
+}
+
+.btn-red {
+    background-color: red;
+
+}
+
+.box1 {
+    border-top: 0.25rem solid red;
+    border-top-left-radius: 50% 100%;
+    border-top-right-radius: 50% 100%;
+    height: 10vh;
+    width: 100vw;
+    background-color: red;
+    position: absolute;
+    bottom: 0px;
+    background: radial-gradient(72% 517% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 99%), black;
+    padding: 0;
+    margin: 0;
+    border-bottom: 0px;
+}
+
+.boxes img {
+    border-radius: 5px;
+}
+
+.boxes a :hover {
+    transform: scale(1.125);
+}
+
+.yo {
+    color: white;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    padding: 0 25px;
+    padding-bottom: 25px;
+    font-size: 30px;
+    margin-left: 70px;
+    font-weight: bold;
+}
+
+.movies {
+    display: flex;
+    margin: auto;
+    width: 80vw;
+    overflow-x: visible;
+    overflow-y: hidden;
+    gap: 30px;
+}
+
+.yo2 {
+    margin-top: 50px;
+}
+
+.reasons {
+    display: flex;
+    width: 80vw;
+    margin: auto;
+    gap: 15px;
+}
+
+.boxes2 {
+    border: 2px solid transparent;
+    border-radius: 25px;
+    height: 30vh;
+    min-width: 15vw;
+    background: radial-gradient(143% 508% at 50% -408%, rgba(64, 97, 231, 0.4) 78%, rgba(168, 18, 18, 0.1) 108%), black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+}
+
+@media only screen and (max-width: 1200px) {
+    .reasons {
+        flex-direction: column;
+    }
+}
+
+.boxes2 h1 {
+    color: white;
+    font-size: 22px;
+    padding-top: 5px;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+.boxes2 div {
+    color: rgb(141, 137, 137);
+    margin: 5px;
+    padding: 5px;
+}
+
+.faq {
+    display: flex;
+    flex-direction: column;
+    width: 80vw;
+    margin: auto;
+}
+.boxes3{
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    width: 80vw;
+    height: 13vh;
+    margin: 5px;
+    padding-left: 15px;
+    background-color: rgba(58, 58, 58, 0.651);
+    color: rgb(255, 255, 255);
+    display: flex;
+    font-size: 25px;
+    align-items: center;
+}
+.yo3{
+    margin-top: 25px;
+}
+.finish button{
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: white;
+    width: 150px;
+    background-color: red;
+    border: 2px transparent;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 45px;
+}
+.call{
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: rgb(167, 167, 167);
+    text-decoration: underline;
+    margin: 45px 0;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+@media only screen and (max-width:1200px) {
+    .footer{
+        display: flex;
+        flex-direction: column;
+    }
+}
+.boxes4{
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    border: 2px solid rgb(0, 0, 0);
+    min-width: 20px;
+    height: 20px;
+    color: rgb(167, 167, 167);
+    text-decoration: underline;
+    padding: 5px;
+}
+.lastbtn{
+     background: transparent;
+     width: 80px;
+     margin-top:50px ;
+}
